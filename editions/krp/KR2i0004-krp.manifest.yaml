@@ -20,8 +20,8 @@ assets:
   - {seq: 0, filename: KR2i0004_000-krp.yaml, hash: 'sha256:85c2c652039780ab5b0fedf774466bf3780d23166449a5362688a10736e66f31'}
   - {seq: 1, filename: KR2i0004_001-krp.yaml, hash: 'sha256:83c5e3e153acf41ea892b2c87efd1c2ef0d78a612806e9ccbfcf0e33394ff698'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR2i0004_000-krp.markers.yaml, hash: 'sha256:77fff265cefc707f5edcde82fcb4b647c396c0f4390ec862fd68d18895efab47'}
-  - {seq: 1, role: markers, filename: assets/KR2i0004_001-krp.markers.yaml, hash: 'sha256:8d7abacf7acfc26ce46ab2a74c9af2d2c9216a9f35dd49c765cd147eb615c78d'}
+  - {seq: 0, role: markers, filename: assets/KR2i0004_000-krp.markers.yaml, hash: 'sha256:134e757e5fa26e458df8d0781cecb50a878b7fd9493d20304480f53a6c13a965'}
+  - {seq: 1, role: markers, filename: assets/KR2i0004_001-krp.markers.yaml, hash: 'sha256:4ba32f21ce56c7c19e2112df2ad73ce5e1941d1fd13e6bd2e2532c5338a454db'}
 table_of_contents:
 - ref:
     seq: 0
@@ -43,4 +43,4 @@ table_of_contents:
   label: 鄴中記
   type: section
   level: 1
-hash: sha256:3abde4796a42538f328f186171d95662079cf6206e4f275585245aadc347db5c
+hash: sha256:77fa482beeb7410c5891e57dae621ed821d7e200121b6db6a9101cfb93e69920
